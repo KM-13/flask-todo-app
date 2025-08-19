@@ -1,0 +1,11 @@
+.delete-button {
+    color: red;
+    margin-left: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.delete-button:hover {
+    color: darkred;
+    text-decoration: underline;
+}
